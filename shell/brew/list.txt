@@ -2,6 +2,7 @@
 # Formulae.
 ################################################################################
 
+abseil
 ada-url
 aom
 bazelisk
@@ -47,12 +48,13 @@ hdrhistogram_c
 htop
 icu4c@76
 icu4c@77
-icu4c@78
+icu4c@79
 imagemagick
 iperf3
 isl
 jbig2dec
 jdtls
+jemalloc
 jpeg-turbo
 jq
 json-c
@@ -81,9 +83,9 @@ libmaxminddb
 libmpc
 libnghttp2
 libnghttp3
-libngtcp2
 libomp
 libpng
+libpsl
 libsm
 libsmi
 libsodium
@@ -134,7 +136,6 @@ oniguruma
 opencode
 openjdk
 openjdk@17
-openjdk@21
 openjpeg
 openssl@3
 openssl@4
@@ -149,8 +150,7 @@ pycparser
 python-packaging
 python@3.11
 python@3.12
-python@3.13
-python@3.14
+python@3.15
 qbittorrent-cli
 readline
 ripgrep
@@ -190,7 +190,7 @@ zstd
 ################################################################################
 
 battle-net
-clion
+claude-code
 codex
 cursor
 discord
@@ -198,9 +198,8 @@ docker-desktop
 dotnet-sdk
 epic-games
 gimp
-goland
+grok-build-app
 gstreamer-runtime
-intellij-idea
 iterm2
 keepassxc
 mactex
@@ -210,7 +209,6 @@ microsoft-teams
 mongodb-compass
 outline-manager
 pgadmin4
-pycharm
 qbittorrent
 raycast
 slack

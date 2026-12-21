@@ -4,10 +4,6 @@ return {
         event = { "BufReadPre", "BufNewFile" },
         build = ":TSUpdate",
         branch = "master",
-        dependencies = {
-            "windwp/nvim-ts-autotag",
-            "JoosepAlviste/nvim-ts-context-commentstring",
-        },
         config = function()
             local treesitter = require("nvim-treesitter.configs")
 
@@ -20,10 +16,6 @@ return {
                 indent = {
                     enable = true,
                     disable = { "c", "cpp" },
-                },
-                -- Enable autotagging.
-                autotag = {
-                    enable = true,
                 },
                 -- Ensure these language parsers are installed.
                 ensure_installed = {
@@ -40,11 +32,6 @@ return {
 
                     "lua",
 
-                    "java",
-                    "kotlin",
-
-                    "proto",
-
                     "bash",
 
                     "json",
@@ -57,16 +44,6 @@ return {
                     "vim",
                     "dockerfile",
                     "gitignore",
-
-                    "javascript",
-                    "typescript",
-                    "tsx",
-                    "html",
-                    "css",
-                    "prisma",
-                    "svelte",
-                    "graphql",
-                    "query",
                 },
                 -- Auto install above language parsers.
                 auto_install = true,
@@ -80,10 +57,6 @@ return {
                     },
                 },
             })
-
-            -- Enable nvim-ts-context-commentstring plugin for commenting tsx and jsx.
-            local ts_context_commentstring = require("ts_context_commentstring")
-            ts_context_commentstring.setup({})
         end,
     },
 }

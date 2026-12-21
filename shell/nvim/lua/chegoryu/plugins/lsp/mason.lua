@@ -10,8 +10,6 @@ return {
         "WhoIsSethDaniel/mason-tool-installer.nvim",
     },
     config = function()
-        local config = require("chegoryu.core.config")
-
         local mason = require("mason")
         local mason_lspconfig = require("mason-lspconfig")
         local mason_null_ls = require("mason-null-ls")
@@ -48,28 +46,6 @@ return {
 
             -- Lua.
             "lua_ls",
-
-            -- Java.
-            "jdtls",
-
-            -- Kotlin.
-            "kotlin_language_server",
-
-            -- Html.
-            "html",
-
-            -- CSS.
-            "cssls",
-            "tailwindcss",
-
-            -- UI Overall.
-            "emmet_ls",
-
-            -- TypeScript.
-            "ts_ls",
-
-            -- Vue.
-            "vuels",
         }
 
         local formatters_and_linters = {
@@ -94,20 +70,7 @@ return {
 
             -- Lua.
             "stylua",
-
-            -- Kotlin.
-            "ktlint",
-
-            -- UI.
-            "prettier",
-            "eslint_d",
         }
-
-        if not config.IS_PINELY then
-            -- C#.
-            table.insert(language_servers, "omnisharp")
-            table.insert(formatters_and_linters, "csharpier")
-        end
 
         mason_lspconfig.setup({
             -- List of servers for mason to install.

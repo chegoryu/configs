@@ -76,7 +76,6 @@ return {
         end
 
         local formatting_rustfmt_source = require("none-ls.formatting.rustfmt")
-        local diagnostics_eslint_d_source = require("none-ls.diagnostics.eslint_d")
         local cspell = require("cspell")
 
         local sources = {
@@ -107,21 +106,6 @@ return {
             -- Lua.
             formatting.stylua,
 
-            -- Kotlin.
-            formatting.ktlint,
-
-            -- UI.
-            formatting.prettier.with({
-                extra_args = {
-                    "--tab-width=4",
-                },
-            }),
-            diagnostics_eslint_d_source.with({
-                condition = function(utils)
-                    return utils.root_has_file(".eslintrc.js") or utils.root_has_file(".eslintrc.json")
-                end,
-            }),
-
             -- Spell.
             cspell.diagnostics.with({
                 diagnostics_postprocess = function(d)
@@ -137,20 +121,6 @@ return {
             }),
             cspell.code_actions,
         }
-
-        -- This if is required because we do not want to install csharpier.
-        -- Condition inside options allows to avoid running formatter, but null-ls will still try to install it.
-        if not config.IS_PINELY then
-            -- C#.
-            table.insert(
-                sources,
-                formatting.csharpier.with({
-                    condition = function()
-                        return not config.IS_PINELY
-                    end,
-                })
-            )
-        end
 
         null_ls.setup({
             sources = sources,

@@ -4,7 +4,6 @@ code --install-extension CS128.cs128-clang-tidy
 code --install-extension golang.go
 code --install-extension llvm-vs-code-extensions.vscode-clangd
 code --install-extension ms-azuretools.vscode-docker
-code --install-extension ms-dotnettools.csharp
 code --install-extension ms-python.python
 code --install-extension ms-python.vscode-pylance
 code --install-extension ms-toolsai.jupyter

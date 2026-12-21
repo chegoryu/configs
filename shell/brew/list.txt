@@ -39,8 +39,6 @@ gnupg
 gnutls
 go
 golangci-lint
-gradle
-gradle-completion
 graphite2
 grpcurl
 harfbuzz
@@ -53,14 +51,11 @@ imagemagick
 iperf3
 isl
 jbig2dec
-jdtls
 jemalloc
 jpeg-turbo
 jq
 json-c
 jupyterlab
-kotlin
-ktlint
 leptonica
 libarchive
 libassuan
@@ -120,7 +115,6 @@ lzo
 m4
 merve
 meson
-mono
 mpdecimal
 mpfr
 nbytes
@@ -131,11 +125,8 @@ ninja
 nmap
 node
 npth
-omnisharp-mono
 oniguruma
 opencode
-openjdk
-openjdk@17
 openjpeg
 openssl@3
 openssl@4
@@ -195,7 +186,6 @@ codex
 cursor
 discord
 docker-desktop
-dotnet-sdk
 epic-games
 gimp
 grok-build-app

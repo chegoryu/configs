@@ -14,10 +14,6 @@ return {
             ts_config = {
                 -- Don't add pairs in lua string treesitter nodes.
                 lua = { "string" },
-                -- Don't add pairs in javscript template_string treesitter nodes.
-                javascript = { "template_string" },
-                -- Don't check treesitter on java.
-                java = false,
             },
         })
 

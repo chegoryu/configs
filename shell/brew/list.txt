@@ -4,7 +4,7 @@
 
 ada-url
 aom
-bazel
+bazelisk
 black
 brotli
 c-ares

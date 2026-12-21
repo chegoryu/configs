@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   junk-cpp-echo-server:
     image: ghcr.io/chegoryu/junk/cpp-echo-server:latest

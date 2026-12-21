@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   junk-python-echo-server:
     image: ghcr.io/chegoryu/junk/python-echo-server:latest

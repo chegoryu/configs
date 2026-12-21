@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   junk-rust-echo-server:
     image: ghcr.io/chegoryu/junk/rust-echo-server:latest

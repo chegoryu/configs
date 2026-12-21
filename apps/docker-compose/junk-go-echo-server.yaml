@@ -1,4 +1,3 @@
-version: "3.9"
 services:
   junk-go-echo-server:
     image: ghcr.io/chegoryu/junk/go-echo-server:latest

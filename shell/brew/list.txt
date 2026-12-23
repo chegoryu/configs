@@ -183,7 +183,6 @@ zstd
 battle-net
 claude-code
 codex
-cursor
 discord
 docker-desktop
 epic-games

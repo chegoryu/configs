@@ -56,7 +56,6 @@ return {
             filetypes = {
                 "c",
                 "cpp",
-                "c",
                 "h",
             },
         }
@@ -114,7 +113,6 @@ return {
                 filetypes = {
                     "c",
                     "cpp",
-                    "c",
                     "h",
                     "py",
                 },

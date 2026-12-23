@@ -5,7 +5,7 @@ sudo apt-get update && sudo apt-get install libevent-dev ncurses-dev build-essen
 temp_dir=$(mktemp -d)
 cd "$temp_dir"
 
-git clone --depth 1 -b 3.3a https://github.com/tmux/tmux.git
+git clone --depth 1 -b 3.8a https://github.com/tmux/tmux.git
 
 cd tmux
 

@@ -134,8 +134,8 @@ alias reload_zsh="source ~/.zshrc"
 
 alias arc="git"
 
-alias g++="g++-13"
-alias gcc="gcc-13"
+alias g++="g++-16"
+alias gcc="gcc-16"
 
 alias jq="jq --indent 4"
 

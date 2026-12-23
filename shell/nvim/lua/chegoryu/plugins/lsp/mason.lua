@@ -7,7 +7,6 @@ return {
         -- Bridges gap b/w mason & lspconfig.
         "mason-org/mason-lspconfig.nvim",
         "jay-babu/mason-null-ls.nvim",
-        "WhoIsSethDaniel/mason-tool-installer.nvim",
     },
     config = function()
         local mason = require("mason")
